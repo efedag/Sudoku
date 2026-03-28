@@ -30,18 +30,16 @@ A modern, minimalist desktop **Sudoku** game built with **Python** and **CustomT
 
 ## 🖼️ Screenshots
 
-> Actual in-game screenshots from the application.
-
-### 1️⃣ Dark Theme — Hard Difficulty
+### 1️⃣ Easy — Dark Theme
 
 <p align="center">
-  <img src="screenshots/dark_theme.png" alt="Dark Theme" width="700"/>
+  <img src="screenshots/easy_dark.png" alt="Easy - Dark Theme" width="700"/>
 </p>
 
-### 2️⃣ Gameplay — Expert Difficulty
+### 2️⃣ Expert — Light Theme
 
 <p align="center">
-  <img src="screenshots/gameplay.png" alt="Gameplay" width="700"/>
+  <img src="screenshots/expert_light.png" alt="Expert - Light Theme" width="700"/>
 </p>
 
 ---
